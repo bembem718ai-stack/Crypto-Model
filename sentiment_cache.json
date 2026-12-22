@@ -1,12 +1,12 @@
 {
   "BTC": {
-    "fetched_at": "2026-12-14T15:06:02.294843+00:00",
+    "fetched_at": "2026-12-22T16:23:25.321298+00:00",
     "gate": {
       "decision": "PROCEED",
       "gate_multiplier": 1.0,
-      "reason": "Sentiment (-0.059) across 17912 mentions is neutral or positive \u2014 no gating applied.",
-      "sentiment_mentions": 17912,
-      "sentiment_score": -0.059
+      "reason": "Sentiment (-0.043) across 10040 mentions is neutral or positive \u2014 no gating applied.",
+      "sentiment_mentions": 10040,
+      "sentiment_score": -0.043
     }
   }
 }
